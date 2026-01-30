@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Tracker</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login-wrapper">
+        <div class="glass-card">
+            <div class="brand-header">
+                <i class="fas fa-wallet"></i>
+                <h2 id="title">Login</h2>
+            </div>
+
+            <div class="input-field">
+                <i class="fas fa-user"></i>
+                <input type="text" id="user" placeholder="Username" required>
+            </div>
+
+            <div class="input-field">
+                <i class="fas fa-lock"></i>
+                <input type="password" id="pass" placeholder="Password" required>
+            </div>
+
+            <button onclick="auth()" class="main-btn">
+                <span id="btnTxt">Login</span>
+            </button>
+
+            <div class="switch-prompt">
+                <p>Don't have an account? <span onclick="toggle()">Sign Up</span></p>
+            </div>
+        </div>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

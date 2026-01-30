@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BudgetPlanner | Smart Money Management</title>
+  <link rel="stylesheet" href="1.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo"><i class="fas fa-bolt"></i> BudgetPlanner</div>
+  <div class="nav-buttons" id="navAuth">
+    <a href="login.html" class="btn-outline">Login</a>
+    <a href="login.html" class="btn-primary">Get Started</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>Free Expense Tracker & <span>Budget Planner</span></h1>
+  <p>Track expenses and manage budgets easily. Your data stays private in your browser.</p>
+  <div class="hero-buttons">
+    <a href="login.html" class="btn-primary big">Start Tracking</a>
+    <a href="#features" class="btn-outline big">View Features</a>
+  </div>
+</section>
+
+<section id="features" class="features">
+  <div class="feature-card">
+    <i class="fas fa-chart-line"></i>
+    <h3>Track Expenses</h3>
+    <p>Log daily spending instantly.</p>
+  </div>
+  <div class="feature-card">
+    <i class="fas fa-mobile-alt"></i>
+    <h3>Responsive</h3>
+    <p>Works on Phone, Tablet, and PC.</p>
+  </div>
+</section>
+
+<script>
+  // If user is already logged in, change buttons to "Dashboard"
+  const user = localStorage.getItem('currentUser');
+  if(user) {
+    document.getElementById('navAuth').innerHTML = `<a href="ss.html" class="btn-primary">Go to Dashboard</a>`;
+  }
+</script>
+</body>
+</html>
