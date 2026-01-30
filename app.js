@@ -647,35 +647,12 @@
             }
         }
 
-        // =====================================================
-        // INITIALIZE APP ON LOAD
-        // =====================================================
-        document.addEventListener('DOMContentLoaded', function() {
-            // Set default dates to today
-            const today = new Date().toISOString().split('T')[0];
-            document.getElementById('expenseDate').value = today;
-            document.getElementById('timeDate').value = today;
-            
-            // Load all data
-            updateDashboard();
-            displayExpenses();
-            displayBudgets();
-            displayGoals();
-            displayTasks();
-            displayHabits();
-            displaySubscriptions();
-            displayTimeEntries();
-            
-            // Add demo data if this is first time
-            if (expenses.length === 0 && localStorage.getItem('demoLoaded') !== 'true') {
-                loadDemoData();
-            }
-        });
-
+        
         
         window.clearAllData = function() {
             if (confirm('This will delete ALL data. Are you sure?')) {
                 localStorage.clear();
                        location.reload();
             }
+
         };
